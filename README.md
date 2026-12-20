@@ -6,6 +6,8 @@ with multiplayer support.
 
 ![Windows desktop screenshot with two windows. One is Delta Chat messenger with the "Gamers" chat open, one message says "We gamin?" and the attachment is "Quake III Arena app". The other window is titled "Quake III Arena - Gamers" and it shows the shooter game with two players.](https://github.com/WofWca/quake3.xdc/blob/screenshot/screenshot.png)
 
+https://github.com/user-attachments/assets/bae8b6b5-2162-42b9-8b4b-f0c44b926faa
+
 ## Usage
 
 1. Install [Delta Chat](https://delta.chat) (or another messenger
